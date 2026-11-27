@@ -34,6 +34,15 @@
 
 .section1-inner1 .right-side {
   flex: 1 0 calc(30% - 20px);
+  background-color: #e0eaf000;
+  padding: 25px;
+  border-radius: 12px;
+  border-left: 3px solid #3b7cb8;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+  box-sizing: border-box;
+
+  display: flex;
+  flex-direction: column;
 }
 
 .section1-inner1 .right-side span {
@@ -41,9 +50,9 @@
 }
 
 .section1-inner1 .right-side p {
-  margin-bottom: 10px;
-  padding-bottom: 10px;
-  border-bottom: 1px solid rgb(195, 190, 190);
+  margin: 0 0 20px;
+  padding: 0;
+  border: none;
 }
 
 .section1-inner1 .right-side p a {
@@ -59,17 +68,41 @@
   border: none;
 }
 
+.about-social-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin: 0 0 20px;
+}
+
+.about-social-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #3b7cb8;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.about-social-links a:hover {
+  text-decoration: underline;
+  color: #214f7c;
+}
+
 .download-btn {
   padding: 10px 20px;
   border: none;
-  background-color: #11345c;
+  background-color: #296198;
   color: whitesmoke;
   border-radius: 5px;
-  transition: 0.2s;
+  transition: background-color 0.2s ease;
 }
 
-.download-btn:hover{
-  background-color: #296198;
+.download-btn:hover {
+  background-color: #214f7c;
+  transition: background-color 0.2s ease;
+  cursor: pointer;
 }
 
 /****** Section1-inner2 ******/
@@ -106,7 +139,7 @@
   gap: 3px;
   font-weight: bold;
   font-size: 25px;
-  color: #5D656D;
+  color: #5d656d;
 }
 
 .section1-inner2 .text .number i {

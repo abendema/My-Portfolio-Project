@@ -60,7 +60,6 @@
   object-fit: cover;
 }
 
-
 /******* Overlay ******/
 .gallery .overlay p,
 .gallery .overlay h4 {
@@ -69,7 +68,7 @@
   color: whitesmoke;
 }
 
-.gallery .overlay p{
+.gallery .overlay p {
   line-height: 1.6;
 }
 
@@ -84,12 +83,12 @@
   font-size: clamp(12px, 1.5vw, 18px);
 }
 
-.gallery .overlay p .easy{
+.gallery .overlay p .easy {
   color: #28a745; /* green for easy */
 }
 
-.gallery .overlay p .medium{
-  color: #fd7e14; /* orange for medium */
+.gallery .overlay p .hard {
+  color: #dc3545; /* red for hard */
 }
 
 .gallery .overlay {
@@ -114,6 +113,6 @@
 .section4 .gallery .img-3:hover .overlay,
 .section4 .gallery .img-4:hover .overlay,
 .section4 .gallery .img-5:hover .overlay,
-.section4 .gallery .img-6:hover .overlay{
+.section4 .gallery .img-6:hover .overlay {
   opacity: 1;
 }
